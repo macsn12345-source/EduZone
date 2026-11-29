@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EduZone</title>
+<style>
+body {
+  background: #101827;
+  color: white;
+  font-family: Tahoma;
+  text-align: center;
+  margin: 0;
+}
+header {
+  background: #172338;
+  padding: 25px;
+  color: #60a5fa;
+  font-size: 28px;
+}
+.hero {
+  padding: 70px 20px;
+  background: linear-gradient(135deg,#1e3a8a,#6d28d9);
+}
+h1 { font-size: 32px; }
+button {
+  background: #38bdf8;
+  padding: 12px 25px;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.courses {
+  padding: 35px 15px;
+}
+.card {
+  background: #1e293b;
+  padding: 25px;
+  margin: 15px auto;
+  max-width: 350px;
+  border-radius: 12px;
+}
+footer {
+  background: #172338;
+  padding: 20px;
+}
+</style>
+</head>
+<body>
+
+<header>🎓 EduZone</header>
+
+<section class="hero">
+<h1>به دنیای یادگیری خوش آمدی!</h1>
+<p>اینجا می‌تونی رایگان یاد بگیری و پیشرفت کنی.</p>
+<button onclick="document.getElementById('courses').scrollIntoView()">
+شروع یادگیری
+</button>
+</section>
+
+<section class="courses" id="courses">
+<h2>📚 دوره‌های آموزشی</h2>
+
+<div class="card">
+<h3>💻 آموزش کامپیوتر</h3>
+<p>یادگیری کامپیوتر از صفر تا پیشرفته</p>
+<button onclick="alert('به زودی!')">مشاهده دوره</button>
+</div>
+
+<div class="card">
+<h3>🌐 برنامه‌نویسی</h3>
+<p>آموزش HTML و CSS</p>
+<button onclick="alert('به زودی!')">مشاهده دوره</button>
+</div>
+
+<div class="card">
+<h3>🎮 ماینکرفت</h3>
+<p>آموزش ترفندها و نکات ماینکرفت</p>
+<button onclick="alert('به زودی!')">مشاهده دوره</button>
+</div>
+</section>
+
+<footer>
+EduZone | آموزش رایگان برای همه ❤️
+</footer>
+
+</body>
+</html>
